@@ -3,7 +3,7 @@
 
 - 👨‍💻 All of my projects are available at [https://fauzanalzuardi.carrd.co](https://fauzanalzuardi.carrd.co)
 
-- 📫 How to reach me **fauzaalzuardi@gmail.com**
+- 📫 How to reach me **alzuardif@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
